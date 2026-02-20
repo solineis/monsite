@@ -1,120 +1,173 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Soline is online !</title>
-    <style>
-        @font-face {
-            font-family: 'MD-Primer-Test';
-            src: url('MD-Primer-Test');
-            src: local('MDPrimerTest-Regular'), local('MDPrimerTest'),
-                url('MD-Primer-Test/MDPrimerTest/MDPrimerTest-Regular.otf') format('embedded-opentype'),
-                url('MD-Primer-Test/MDPrimerTest/MDPrimerTest-Regular.otf') format('otf'),
-                url('MD-Primer-Test/MDPrimerTest/MDPrimerTest-Regular.otf') format('otf'),
-                url('MD-Primer-Test/MDPrimerTest/MDPrimerTest-Regular.otf') format('truetype');
-            font-weight: normal;
-            font-style: normal;
-            font-display: auto;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Soline Garois — Créatrice de contenus digitaux basée à Paris.">
+  <title>Soline Garois — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Styles spécifiques à la landing page */
+    body {
+      background: #ffffff;
+    }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+    /* Fond minimaliste avec très légère texture */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background: radial-gradient(ellipse at 60% 20%, rgba(245, 245, 245, 0.6) 0%, transparent 65%);
+      pointer-events: none;
+      z-index: 0;
+    }
 
-        body {
-            font-family: 'MD-Primer-Test';
-            font-weight: normal;
-            font-style: normal;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            background-color: #fff;
-            color: #555;
-        }
+    .landing {
+      position: relative;
+      z-index: 1;
+    }
 
-        .container {
-            text-align: center;
-        }
+    /* Image cliquable renvoie vers le haut de page */
+    .profile-image-landing {
+      display: block;
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 1px solid rgba(0, 0, 0, 0.07);
+      flex-shrink: 0;
+      transition: opacity 0.25s, transform 0.3s;
+    }
 
-        .image {
-            margin-bottom: 10px;
-            cursor: pointer; /* Pour montrer que c'est cliquable */
-        }
+    .profile-image-landing:hover {
+      opacity: 0.88;
+      transform: scale(1.02);
+    }
 
-        .image img {
-            max-width: 100px;
-            height: auto;
-        }
+    .profile-image-landing img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
 
-        .text {
-            font-size: 16px;
-            margin-bottom: 5px;
-            line-height: 1.5;
-        }
+    /* Liens externes rapides sous le menu */
+    .quick-links {
+      display: flex;
+      gap: 20px;
+      margin-top: 4px;
+    }
 
-        .divider {
-            border-top: 1px dashed #ccc;
-            margin: 10px auto;
-            width: 150px;
-        }
+    .quick-links a {
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: #bbb;
+      transition: color 0.2s;
+    }
 
-        .links {
-            margin-top: 10px;
-        }
-
-        .links a {
-            text-decoration: none;
-            color: #3b373a;
-            font-size: 14px;
-            font-weight: bold;
-            margin: 0 10px;
-            transition: color 0.3s;
-        }
-
-        .links a:hover {
-            color: #d23c3c;
-        }
-
-        /* Fading in the page */
-body {
-  opacity: 0;
-  transition: opacity 1s ease-in;
-}
-
-body.loaded {
-  opacity: 1;
-}
-
-    </style>
+    .quick-links a:hover {
+      color: #555;
+    }
+  </style>
 </head>
 <body>
-    <script>
-        document.addEventListener("DOMContentLoaded", () => {
-          document.body.classList.add('loaded');
-        }); 
-      </script>
-      
-    <link rel="preload" href="MD-Primer-Test.woff2" as="font" type="font/woff2" crossorigin>
-    <div class="container">
-        <div class="image">
-            <img id="randomImage" src="lettre.png" alt=".">
-        </div>
-        <div class="text">hi, i'm soline<br>digital content creator based in paris</div>
-        <div class="divider"></div>
-        <div class="links">
-            <a href="https://www.linkedin.com/in/soline-garois/" target="_blank" rel="noopener noreferrer">LINKEDIN</a>
-            <a href="https://drive.google.com/file/d/17w7dSLdTlJj8C2dfM7kSYzt1dP9RriJQ/view?usp=sharing" target="_blank" rel="noopener noreferrer">CV</a>
-            <a href="https://www.canva.com/design/DAGbixvHdag/whv8H5zFrf_LL6w6YVY7tQ/view?utm_content=DAGbixvHdag&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h09ec675f50#1" target="_blank" rel="noopener noreferrer">MY WORK</a>
-            <a href="MAILTO:solinegarois@gmail.com" target="_blank" rel="noopener noreferrer">LET'S TALK !</a>
-        </div>
+
+  <main class="landing">
+    <div class="landing-card">
+
+      <!-- Espace photo (remplacer lettre.png par votre photo) -->
+      <a href="#" class="profile-image-landing" aria-label="Photo de profil">
+        <img src="lettre.png" alt="Soline Garois">
+      </a>
+
+      <!-- Titre principal -->
+      <h1 class="landing-title">Bienvenue sur<br>mon Portfolio</h1>
+
+      <div class="landing-divider"></div>
+
+      <!-- Courte présentation -->
+      <p class="landing-bio">
+        Créatrice de contenus digitaux basée à Paris.<br>
+        Spécialisée en réseaux sociaux &amp; stratégie visuelle.<br>
+        Passionnée par la narration de marque.
+      </p>
+
+      <!-- Menu déroulant principal -->
+      <div class="dropdown">
+        <button class="dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+          Explorer mon travail <span class="chevron">&#8964;</span>
+        </button>
+        <ul class="dropdown-menu" role="menu">
+          <li role="none">
+            <a href="lvmh.html" role="menuitem">
+              Créations pour LVMH — Hôtel Management
+            </a>
+          </li>
+          <li role="none">
+            <a href="cstar.html" role="menuitem">
+              Créations pour Canal+ — Cstar
+            </a>
+          </li>
+          <li role="none">
+            <a href="https://www.linkedin.com/in/soline-garois/" target="_blank" rel="noopener noreferrer" role="menuitem">
+              LinkedIn ↗
+            </a>
+          </li>
+          <li role="none">
+            <!-- Placez votre CV PDF à la racine du site et nommez-le "cv.pdf" -->
+            <a href="cv.pdf" download="CV_SolineGarois.pdf" role="menuitem">
+              Mon CV
+            </a>
+          </li>
+          <li role="none">
+            <a href="mailto:solinegarois@gmail.com" role="menuitem">
+              Discutons !
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Liens rapides discrets -->
+      <div class="quick-links" aria-hidden="true">
+        <a href="https://www.linkedin.com/in/soline-garois/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:solinegarois@gmail.com">Contact</a>
+      </div>
+
     </div>
+  </main>
+
+  <script>
+    // Apparition progressive
+    document.addEventListener('DOMContentLoaded', () => {
+      document.body.classList.add('loaded');
+    });
+
+    // Gestion du menu déroulant
+    const toggle = document.querySelector('.dropdown-toggle');
+    const menu   = document.querySelector('.dropdown-menu');
+
+    toggle.addEventListener('click', () => {
+      const isOpen = menu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    // Fermeture au clic extérieur ou touche Escape
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.dropdown')) {
+        menu.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        menu.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.focus();
+      }
+    });
+  </script>
 
 </body>
 </html>
-
-
-

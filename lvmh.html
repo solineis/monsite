@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Créations réalisées pour LVMH Hôtel Management — Portfolio de Soline Garois.">
+  <title>LVMH — Soline Garois</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Styles spécifiques à cette page */
+    .sidebar .dropdown-menu {
+      /* Sur desktop, le menu s'ouvre vers le bas dans la sidebar */
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page-wrapper">
+
+    <!-- =====================================================
+         SIDEBAR GAUCHE
+         ===================================================== -->
+    <aside class="sidebar" aria-label="Navigation">
+
+      <!-- Photo (cliquable → retour accueil) -->
+      <a href="index.html" class="profile-image" aria-label="Retour à l'accueil">
+        <img src="lettre.png" alt="Soline Garois">
+      </a>
+
+      <!-- Titre -->
+      <h1 class="sidebar-title">Bienvenue sur<br>mon Portfolio</h1>
+
+      <div class="sidebar-divider"></div>
+
+      <!-- Résumé en 3 lignes -->
+      <p class="sidebar-bio">
+        Créatrice de contenus digitaux<br>
+        spécialisée en réseaux sociaux<br>
+        &amp; stratégie visuelle de marque.
+      </p>
+
+      <!-- Menu déroulant -->
+      <div class="dropdown">
+        <button class="dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+          Navigation <span class="chevron">&#8964;</span>
+        </button>
+        <ul class="dropdown-menu" role="menu">
+          <li role="none">
+            <a href="lvmh.html" class="active" role="menuitem" aria-current="page">
+              Créations pour LVMH — Hôtel Management
+            </a>
+          </li>
+          <li role="none">
+            <a href="cstar.html" role="menuitem">
+              Créations pour Canal+ — Cstar
+            </a>
+          </li>
+          <li role="none">
+            <a href="https://www.linkedin.com/in/soline-garois/" target="_blank" rel="noopener noreferrer" role="menuitem">
+              LinkedIn ↗
+            </a>
+          </li>
+          <li role="none">
+            <a href="cv.pdf" download="CV_SolineGarois.pdf" role="menuitem">
+              Mon CV
+            </a>
+          </li>
+          <li role="none">
+            <a href="mailto:solinegarois@gmail.com" role="menuitem">
+              Discutons !
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </aside>
+
+    <!-- =====================================================
+         CONTENU PRINCIPAL
+         ===================================================== -->
+    <main class="main-content">
+
+      <header class="content-header">
+        <h2>Créations pour LVMH — Hôtel Management</h2>
+        <p>Contenus réalisés durant mon alternance chez LVMH Hôtel Management</p>
+      </header>
+
+      <!--
+        ================================================================
+        ZONE DE CONTENU — INSTRUCTIONS
+        ================================================================
+
+        OPTION A — Embed Instagram
+        --------------------------
+        1. Ouvrez votre post sur Instagram.com
+        2. Cliquez sur les ··· (trois points)
+        3. Choisissez "Intégrer" (Embed)
+        4. Copiez le <blockquote> et collez-le dans un <div class="embed-item">
+
+        Exemple :
+        <div class="embed-item">
+          <blockquote class="instagram-media"
+            data-instgrm-captioned
+            data-instgrm-permalink="https://www.instagram.com/p/VOTRE_CODE/"
+            data-instgrm-version="14">
+          </blockquote>
+        </div>
+
+        OPTION B — Vidéo directe (mp4)
+        --------------------------------
+        <div class="embed-item">
+          <video controls preload="metadata" poster="miniature.jpg">
+            <source src="videos/nom-de-la-video.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        ================================================================
+      -->
+
+      <div class="embeds-grid">
+
+        <!-- Emplacement 1 -->
+        <div class="embed-item">
+          <div class="embed-placeholder">
+            <span class="placeholder-icon">&#9654;</span>
+            <span>Post Instagram #1</span>
+            <small>Collez ici votre embed ou vidéo</small>
+          </div>
+        </div>
+
+        <!-- Emplacement 2 -->
+        <div class="embed-item">
+          <div class="embed-placeholder">
+            <span class="placeholder-icon">&#9654;</span>
+            <span>Post Instagram #2</span>
+            <small>Collez ici votre embed ou vidéo</small>
+          </div>
+        </div>
+
+        <!-- Emplacement 3 -->
+        <div class="embed-item">
+          <div class="embed-placeholder">
+            <span class="placeholder-icon">&#9654;</span>
+            <span>Post Instagram #3</span>
+            <small>Collez ici votre embed ou vidéo</small>
+          </div>
+        </div>
+
+        <!-- Emplacement 4 -->
+        <div class="embed-item">
+          <div class="embed-placeholder">
+            <span class="placeholder-icon">&#9654;</span>
+            <span>Post Instagram #4</span>
+            <small>Collez ici votre embed ou vidéo</small>
+          </div>
+        </div>
+
+        <!-- Emplacement 5 -->
+        <div class="embed-item">
+          <div class="embed-placeholder">
+            <span class="placeholder-icon">&#9654;</span>
+            <span>Post Instagram #5</span>
+            <small>Collez ici votre embed ou vidéo</small>
+          </div>
+        </div>
+
+        <!-- Emplacement 6 -->
+        <div class="embed-item">
+          <div class="embed-placeholder">
+            <span class="placeholder-icon">&#9654;</span>
+            <span>Post Instagram #6</span>
+            <small>Collez ici votre embed ou vidéo</small>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+  </div>
+
+  <!-- Script Instagram (chargé seulement si des embeds sont présents) -->
+  <script async defer src="//www.instagram.com/embed.js"></script>
+
+  <script>
+    // Apparition progressive
+    document.addEventListener('DOMContentLoaded', () => {
+      document.body.classList.add('loaded');
+
+      // Menu déroulant
+      const toggle = document.querySelector('.dropdown-toggle');
+      const menu   = document.querySelector('.dropdown-menu');
+
+      toggle.addEventListener('click', () => {
+        const isOpen = menu.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!e.target.closest('.dropdown')) {
+          menu.classList.remove('open');
+          toggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          menu.classList.remove('open');
+          toggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
